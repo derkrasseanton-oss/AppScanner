@@ -1,0 +1,4 @@
+# SHA-256-Hashes bekannter Schadsoftware-APKs, ein Hash pro Zeile.
+# Zeilen mit # werden ignoriert.
+# Aktuelle Hashes findest du z. B. bei MalwareBazaar (bazaar.abuse.ch),
+# Filter: file_type = apk. Einfach dort kopieren und hier einfügen.
